@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- 顶面 -->
+  <polygon points="16,3 28,9 16,15 4,9" fill="#FF5722"/>
+  <!-- 左侧面 -->
+  <polygon points="4,9 16,15 16,27 4,21" fill="#BF360C"/>
+  <!-- 右侧面 -->
+  <polygon points="16,15 28,9 28,21 16,27" fill="#E64A19"/>
+  <!-- 边框高亮 -->
+  <polygon points="16,3 28,9 16,15 4,9" fill="none" stroke="#000" stroke-width="1"/>
+  <polygon points="4,9 16,15 16,27 4,21" fill="none" stroke="#000" stroke-width="1"/>
+  <polygon points="16,15 28,9 28,21 16,27" fill="none" stroke="#000" stroke-width="1"/>
+  <!-- 内部分割线 -->
+  <line x1="4" y1="9" x2="16" y2="15" stroke="#000" stroke-width="1"/>
+</svg>

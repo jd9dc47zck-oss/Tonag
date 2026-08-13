@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- 左刀片 -->
+  <polygon points="4,2 10,2 10,6 22,18 26,18 26,22 20,22 8,10 4,10" fill="#2196F3"/>
+  <polygon points="8,2 10,2 10,6 22,18 26,18 26,22 20,22 8,10 4,10" fill="#fff"/>
+  <!-- 左刀片亮部 -->
+  <polygon points="4,2 7,2 9,9 5,9" fill="#BBDEFB"/>
+  <!-- 右刀片 -->
+  <polygon points="12,2 16,2 16,6 6,18 2,18 2,22 8,22 22,10 26,10 26,6 18,6 14,4" fill="#2196F3"/>
+  <!-- 剪刀柄 -->
+  <rect x="4" y="24" width="3" height="6" fill="#000"/>
+  <rect x="2" y="26" width="7" height="3" fill="#000"/>
+  <rect x="25" y="24" width="3" height="6" fill="#000"/>
+  <rect x="23" y="26" width="7" height="3" fill="#000"/>
+</svg>

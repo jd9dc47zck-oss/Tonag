@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>薯饼工作室 - 服务大厅</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- 天空动态叠加层 -->
+  <div class="drift-clouds">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+  <div class="flying-birds">
+    <div class="bird b1"></div>
+    <div class="bird b2"></div>
+    <div class="bird b3"></div>
+    <div class="bird b4"></div>
+  </div>
+  <div class="falling-leaves">
+    <div class="leaf"></div><div class="leaf l2"></div><div class="leaf l3"></div>
+    <div class="leaf l4"></div><div class="leaf l5"></div>
+  </div>
+
+  <main class="services-page">
+    <!-- 顶部导航 -->
+    <nav class="top-nav">
+      <div class="nav-brand" onclick="goTo('index.html')">
+        <div class="nav-brand-icon"></div>
+        <span>薯饼工作室</span>
+      </div>
+      <div class="nav-links">
+        <a class="nav-link" href="javascript:void(0)" onclick="goTo('index.html')">首页</a>
+        <a class="nav-link" href="#services">服务</a>
+        <a class="nav-link" href="javascript:void(0)" onclick="alert('微信公众号：薯饼工作室\\n邮箱：contact@shubing.studio\\n（占位文案，请替换）')">联系</a>
+      </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <header class="page-header" id="services">
+      <h2 class="page-title">服务大厅</h2>
+      <p class="page-subtitle">选一项，让你的想法落地</p>
+    </header>
+
+    <!-- 功能卡片网格 -->
+    <section class="services-grid">
+      <!-- 1. 开发网站 -->
+      <a class="service-card color-1" href="pages/website.html">
+        <span class="service-card-number">01</span>
+        <div class="service-icon"><img src="images/icons/icon-website.svg" alt="开发网站"></div>
+        <h3 class="service-title">开发网站</h3>
+        <p class="service-desc">从企业站到创意互动站，全栈开发一站搞定</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 2. 开发游戏 -->
+      <a class="service-card color-2" href="pages/game.html">
+        <span class="service-card-number">02</span>
+        <div class="service-icon"><img src="images/icons/icon-game.svg" alt="开发游戏"></div>
+        <h3 class="service-title">开发游戏</h3>
+        <p class="service-desc">独立游戏 / H5 小游戏 / 像素风 Roguelike</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 3. 制作手机工具 -->
+      <a class="service-card color-3" href="pages/mobile.html">
+        <span class="service-card-number">03</span>
+        <div class="service-icon"><img src="images/icons/icon-mobile.svg" alt="制作手机工具"></div>
+        <h3 class="service-title">制作手机工具</h3>
+        <p class="service-desc">iOS / Android 双端 App，效率工具 / 工具箱</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 4. 制作电脑工具 -->
+      <a class="service-card color-4" href="pages/pc.html">
+        <span class="service-card-number">04</span>
+        <div class="service-icon"><img src="images/icons/icon-pc.svg" alt="制作电脑工具"></div>
+        <h3 class="service-title">制作电脑工具</h3>
+        <p class="service-desc">桌面应用 / 浏览器插件 / 自动化脚本</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 5. 广告拍摄 -->
+      <a class="service-card color-5" href="pages/ad.html">
+        <span class="service-card-number">05</span>
+        <div class="service-icon"><img src="images/icons/icon-ad.svg" alt="广告拍摄"></div>
+        <h3 class="service-title">广告拍摄</h3>
+        <p class="service-desc">产品 TVC / 信息流短视频 / 创意分镜</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 6. 电影拍摄 -->
+      <a class="service-card color-6" href="pages/movie.html">
+        <span class="service-card-number">06</span>
+        <div class="service-icon"><img src="images/icons/icon-movie.svg" alt="电影拍摄"></div>
+        <h3 class="service-title">电影拍摄</h3>
+        <p class="service-desc">剧情短片 / MV / 视觉特效镜头</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 7. 视频剪辑 -->
+      <a class="service-card color-7" href="pages/video.html">
+        <span class="service-card-number">07</span>
+        <div class="service-icon"><img src="images/icons/icon-video.svg" alt="视频剪辑"></div>
+        <h3 class="service-title">视频剪辑</h3>
+        <p class="service-desc">后期包装 / 调色 / 动效 / 字幕条</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 8. 3D模型制作 -->
+      <a class="service-card color-8" href="pages/3d.html">
+        <span class="service-card-number">08</span>
+        <div class="service-icon"><img src="images/icons/icon-3d.svg" alt="3D模型制作"></div>
+        <h3 class="service-title">3D模型制作</h3>
+        <p class="service-desc">角色建模 / 场景搭建 / 材质渲染</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 9. 短视频拍摄 -->
+      <a class="service-card color-9" href="pages/shortvideo.html">
+        <span class="service-card-number">09</span>
+        <div class="service-icon"><img src="images/icons/icon-shortvideo.svg" alt="短视频拍摄"></div>
+        <h3 class="service-title">短视频拍摄</h3>
+        <p class="service-desc">抖音 / 视频号 / 小红书爆款内容</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+
+      <!-- 10. steam单机游戏账号 -->
+      <a class="service-card color-10" href="pages/steam.html">
+        <span class="service-card-number">10</span>
+        <div class="service-icon"><img src="images/icons/icon-steam.svg" alt="steam单机游戏账号"></div>
+        <h3 class="service-title">steam单机游戏账号</h3>
+        <p class="service-desc">3A 大作 / 独立精品 / 终身质保</p>
+        <span class="service-cta">立即开始 →</span>
+      </a>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

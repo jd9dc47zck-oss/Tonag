@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>开发网站 - 薯饼工作室</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/services.css">
+  <link rel="icon" href="../images/icons/favicon.svg" type="image/svg+xml">
+  <style>
+    .subpage-content {
+      --card-color: #FFD700;
+      --card-glow: rgba(255, 215, 0, 0.35);
+    }
+  </style>
+</head>
+<body>
+  <div class="subpage">
+  <!-- 天空动态叠加层 -->
+  <div class="drift-clouds">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+  <div class="flying-birds">
+    <div class="bird b1"></div>
+    <div class="bird b2"></div>
+    <div class="bird b3"></div>
+    <div class="bird b4"></div>
+  </div>
+  <div class="falling-leaves">
+    <div class="leaf"></div><div class="leaf l2"></div><div class="leaf l3"></div>
+    <div class="leaf l4"></div><div class="leaf l5"></div>
+  </div>
+
+    <!-- 顶部条 -->
+    <header class="subpage-header">
+      <button class="back-btn" onclick="goTo('../home.html')">← 返回大厅</button>
+    </header>
+
+    <!-- 主体 -->
+    <main class="subpage-main">
+      <div class="subpage-content">
+        <h2 class="subpage-title">
+          <span class="emoji">🌐</span>把你的想法告诉我<br>我来帮你制作开发网站
+        </h2>
+
+        <form id="service-form" autocomplete="off">
+          <div class="input-wrapper">
+            <label class="input-label" for="service-input">需求描述</label>
+            <input
+              type="text"
+              class="pixel-input"
+              id="service-input"
+              placeholder="例如：我想做一个像素风的个人主页，要有动效..."
+              maxlength="200"
+              required
+            >
+            <div class="input-counter" id="input-counter">0 / 200</div>
+          </div>
+
+          <div class="submit-area">
+            <button type="submit" class="submit-btn">确定</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="subpage-footer">
+      你的每个想法都会被认真对待
+    </footer>
+  </div>
+
+  <!-- 加我微信细聊弹窗 -->
+  <div class="modal-overlay" id="modal-wechat">
+    <div class="modal modal-wechat" role="dialog" aria-labelledby="wechat-title">
+      <div class="modal-header">
+        <h2 id="wechat-title">联系作者</h2>
+        <button class="modal-close" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="user-input-echo" style="display:none; margin-bottom:14px; padding:10px; background:#fff8dc; border:2px dashed #b8860b; color:#5a3a1a; font-size:0.95rem; word-break:break-all;"></p>
+        <!-- TODO: 加我微信细聊图片占位，已复制到 images/wechat-add.jpg -->
+        <img src="../images/wechat-add.jpg" alt="加我微信细聊">
+        <div class="wechat-tip">加我微信细聊 💬</div>
+        <div class="wechat-subtip">扫码添加好友，详细沟通你的需求</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/service-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>薯饼工作室</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- 背景动态叠加层 -->
+  <div class="stars">
+    <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+    <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+  </div>
+  <div class="fireflies">
+    <div class="firefly"></div><div class="firefly"></div><div class="firefly"></div><div class="firefly"></div>
+    <div class="firefly"></div><div class="firefly"></div><div class="firefly"></div><div class="firefly"></div>
+    <div class="firefly"></div><div class="firefly"></div><div class="firefly"></div><div class="firefly"></div>
+  </div>
+  <div class="smoke">
+    <div class="smoke-ring"></div><div class="smoke-ring"></div><div class="smoke-ring"></div>
+    <div class="smoke-ring"></div><div class="smoke-ring"></div>
+  </div>
+
+  <main class="home-page">
+    <div class="home-container">
+      <!-- 标题：草坪方块质感 -->
+      <h1 class="home-title">
+        薯饼工作室
+        <span class="title-deco-left"></span>
+        <span class="title-deco-right"></span>
+      </h1>
+
+      <!-- 进入按钮（用户提供的图片） -->
+      <div style="position: relative;">
+        <button class="enter-btn" id="enter-btn" aria-label="进入网站">
+          <span class="enter-corner tl"></span>
+          <span class="enter-corner tr"></span>
+          <span class="enter-corner bl"></span>
+          <span class="enter-corner br"></span>
+          <img src="images/enter-image.jpg" alt="进入按钮" id="enter-img">
+        </button>
+        <div class="enter-hint">点击进入</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- 乞讨弹窗（无标题栏） -->
+  <div class="modal-overlay" id="modal-beg">
+    <div class="modal modal-beg modal-noheader" role="dialog">
+      <button class="modal-close" aria-label="关闭">✕</button>
+      <div class="modal-body">
+        <span class="beg-ember"></span>
+        <span class="beg-ember"></span>
+        <span class="beg-ember"></span>
+        制作不易线上乞讨 行行好
+      </div>
+      <div class="modal-footer">
+        <button class="pixel-btn" id="donate-btn">积德行善</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 积德行善图片弹窗 -->
+  <div class="modal-overlay" id="modal-donate">
+    <div class="modal modal-donate modal-noheader" role="dialog">
+      <button class="modal-close" aria-label="关闭">✕</button>
+      <div class="modal-body">
+        <!-- 积德行善展示图片：images/donate-qr.jpg -->
+        <img src="images/donate-qr.jpg" alt="积德行善">
+        <div class="donate-tip">扫码支持，感恩有你</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
